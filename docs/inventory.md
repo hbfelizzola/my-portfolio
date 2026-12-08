@@ -18,6 +18,10 @@ Newest first. Kind: `employment` or `freelance`. End: a month, or `current`.
 | MECOMO DO BRASIL | yes (on LinkedIn) | Software Developer | employment | 2011-08 | 2012-08 | _? (Brazil)_ | Web development (.NET, jQuery, Ajax, Ext JS, JS, CSS, HTML), Windows Mobile 6 apps, Scrum, MVC. |
 | Altus Sistemas de Automação | yes (on LinkedIn) | Intern | employment | 2007 | 2009 | _? (Brazil)_ | Support in engineering projects. |
 
+Still to fill in before launch:
+- Locations (city and country) for MECOMO AG, MECOMO DO BRASIL and Altus.
+- Tech tags, up to about six, for each Experience.
+
 ## Projects from Experiences
 
 | Project | Experience | What it is | Your role | Public links | Nameable? |

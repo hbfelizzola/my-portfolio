@@ -30,6 +30,10 @@ _Avoid_: Showcase, gallery
 A person or company that hires Humberto for freelance work, past, current or prospective. Prospective Clients are the site's primary audience.
 _Avoid_: Customer, lead
 
+**End client**:
+The company a Client is doing the work for, when Humberto works through a Client such as an agency or contracting firm. An end client may stay unnamed.
+_Avoid_: Customer, final client
+
 **Recruiter**:
 A hiring manager or recruiter evaluating Humberto for employment, the site's secondary audience.
 _Avoid_: Employer, HR
