@@ -40,4 +40,20 @@ The last four came from [Which other MECOMO Projects did Humberto work on?](http
 
 ## Personal Projects
 
-None in the first version. A personal Project joins the Portfolio only once its first version is published, and none is yet.
+A personal Project joins the Portfolio only once its first version is published.
+
+| Project | What it is | Your role | Public links |
+| --- | --- | --- | --- |
+| ai-pal | A Claude Code mod that shows how much of your Claude plan is left and nudges you before a reset throws it away | _?_ | [Page](https://hbfelizzola.de/projects/ai-pal/), [source](https://github.com/hbfelizzola/ai-pal) |
+
+## How Projects appear
+
+From [What does a Project show, and does it get its own page?](https://github.com/hbfelizzola/my-portfolio/issues/8).
+
+- **Selected work** (large entry and its own page): Clinic staff app, Clinic web platform, ai-pal.
+- **Earlier apps** (one table row per app, listing its platforms): ADAC Toursets, OMV Filling Station Finder, ÖAMTC City Guide, Blitzer.de.
+
+Still to fill in before launch:
+- "What I did" and tech for the two clinic Projects.
+- Your role on ai-pal.
+- Platforms for the Clinic staff app and ÖAMTC City Guide.
